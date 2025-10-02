@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--  Spacing / Padding  -->
+    <dimen name="space_0">0dp</dimen>
+    <dimen name="space_2">3dp</dimen>
+    <dimen name="space_4">6dp</dimen>
+    <dimen name="space_6">9dp</dimen>
+    <dimen name="space_8">12dp</dimen>
+    <dimen name="space_10">15dp</dimen>
+    <dimen name="space_12">18dp</dimen>
+    <dimen name="space_14">21dp</dimen>
+    <dimen name="space_16">24dp</dimen>
+    <dimen name="space_18">27dp</dimen>
+    <dimen name="space_20">30dp</dimen>
+    <dimen name="space_24">36dp</dimen>
+    <dimen name="space_28">42dp</dimen>
+    <dimen name="space_32">48dp</dimen>
+    <dimen name="space_36">54dp</dimen>
+    <dimen name="space_40">60dp</dimen>
+    <dimen name="space_48">72dp</dimen>
+    <dimen name="space_56">84dp</dimen>
+    <dimen name="space_64">96dp</dimen>
+    <dimen name="space_72">108dp</dimen>
+    <dimen name="space_80">120dp</dimen>
+    <dimen name="space_96">144dp</dimen>
+    <dimen name="space_112">168dp</dimen>
+    <dimen name="space_128">192dp</dimen>
+
+    <!--  Text Sizes (sp)  -->
+    <dimen name="text_8">10sp</dimen>
+    <dimen name="text_10">12sp</dimen>
+    <dimen name="text_12">15sp</dimen>
+    <dimen name="text_14">17sp</dimen>
+    <dimen name="text_16">20sp</dimen>
+    <dimen name="text_18">22sp</dimen>
+    <dimen name="text_20">24sp</dimen>
+    <dimen name="text_22">26sp</dimen>
+    <dimen name="text_24">28sp</dimen>
+    <dimen name="text_28">32sp</dimen>
+    <dimen name="text_32">36sp</dimen>
+    <dimen name="text_36">40sp</dimen>
+    <dimen name="text_40">44sp</dimen>
+    <dimen name="text_48">52sp</dimen>
+    <dimen name="text_56">60sp</dimen>
+    <dimen name="text_64">68sp</dimen>
+
+    <!--  Corner Radius  -->
+    <dimen name="radius_2">3dp</dimen>
+    <dimen name="radius_4">6dp</dimen>
+    <dimen name="radius_6">9dp</dimen>
+    <dimen name="radius_8">12dp</dimen>
+    <dimen name="radius_12">18dp</dimen>
+    <dimen name="radius_16">24dp</dimen>
+    <dimen name="radius_24">36dp</dimen>
+    <dimen name="radius_32">48dp</dimen>
+    <dimen name="radius_circle">50%</dimen>
+
+    <!--  Icon Sizes  -->
+    <dimen name="icon_16">24dp</dimen>
+    <dimen name="icon_20">30dp</dimen>
+    <dimen name="icon_24">36dp</dimen>
+    <dimen name="icon_32">48dp</dimen>
+    <dimen name="icon_40">60dp</dimen>
+    <dimen name="icon_48">72dp</dimen>
+    <dimen name="icon_56">84dp</dimen>
+    <dimen name="icon_64">96dp</dimen>
+
+    <!--  Elevations  -->
+    <dimen name="elevation_1">2dp</dimen>
+    <dimen name="elevation_2">3dp</dimen>
+    <dimen name="elevation_4">6dp</dimen>
+    <dimen name="elevation_6">9dp</dimen>
+    <dimen name="elevation_8">12dp</dimen>
+    <dimen name="elevation_12">18dp</dimen>
+    <dimen name="elevation_16">24dp</dimen>
+
+    <!--  Sizes (width/height)  -->
+    <dimen name="size_2">8dp</dimen>
+    <dimen name="size_4">10dp</dimen>
+    <dimen name="size_6">12dp</dimen>
+    <dimen name="size_8">14dp</dimen>
+    <dimen name="size_10">16dp</dimen>
+    <dimen name="size_12">18dp</dimen>
+    <dimen name="size_14">20dp</dimen>
+    <dimen name="size_16">24dp</dimen>
+    <dimen name="size_24">36dp</dimen>
+    <dimen name="size_32">48dp</dimen>
+    <dimen name="size_40">60dp</dimen>
+    <dimen name="size_48">72dp</dimen>
+    <dimen name="size_56">84dp</dimen>
+    <dimen name="size_64">96dp</dimen>
+    <dimen name="size_72">108dp</dimen>
+    <dimen name="size_80">120dp</dimen>
+    <dimen name="size_96">144dp</dimen>
+    <dimen name="size_112">168dp</dimen>
+    <dimen name="size_128">192dp</dimen>
+    <dimen name="size_144">216dp</dimen>
+    <dimen name="size_160">240dp</dimen>
+    <dimen name="size_192">288dp</dimen>
+    <dimen name="size_256">384dp</dimen>
+    <dimen name="size_320">480dp</dimen>
+
+
+</resources>

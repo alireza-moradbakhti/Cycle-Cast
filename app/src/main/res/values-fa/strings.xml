@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Cycle Cast</string>
+
+    <string name="welcome_message">به Cycle Cast خوش آمدید!</string>
+    <string name="date_format">yyyy-MM-dd</string>
+
+    <string name="factor_temperature">دما</string>
+    <string name="factor_wind">باد</string>
+    <string name="factor_precipitation">بارندگی</string>
+    <string name="factor_weather">وضعیت هوا</string>
+    <string name="factor_humidity">رطوبت</string>
+
+    <string name="error_network">خطای شبکه. لطفا اتصال اینترنت خود را بررسی کنید.</string>
+    <string name="error_fetch_location">دریافت موقعیت مکانی با خطا مواجه شد: %s</string>
+    <string name="error_fetch_data">دریافت اطلاعات آب و هوا با خطا مواجه شد: %s</string>
+    <string name="error_generic">یک خطای غیرمنتظره رخ داد. %s</string>
+    <string name="error_location">دریافت موقعیت مکانی امکان‌پذیر نیست. لطفا از فعال بودن خدمات موقعیت مکانی اطمینان حاصل کنید.</string>
+    <string name="error_permission">دسترسی به موقعیت مکانی رد شد. لطفا اجازه دسترسی به موقعیت مکانی را بدهید.</string>
+    <string name="error_api_limit">محدودیت نرخ API افزایش یافته است. لطفا بعدا دوباره تلاش کنید.</string>
+    <string name="error_no_data">اطلاعات آب و هوا برای موقعیت مکانی مشخص شده در دسترس نیست.</string>
+    <string name="error_unknown">یک خطای نامشخص رخ داد. لطفا دوباره تلاش کنید.</string>
+
+    <string name="cycling_rating_excellent">برای دوچرخه‌سواری عالی است! 🚴‍♂️</string>
+    <string name="cycling_rating_good">شرایط عالی برای یک دوچرخه‌سواری! 🚴‍♀️</string>
+    <string name="cycling_rating_moderate">شرایط متوسط، آماده باشید ⚠️</string>
+    <string name="cycling_rating_poor">شرایط چالش‌برانگیز 🚫</string>
+    <string name="cycling_rating_dangerous">برای دوچرخه‌سواری توصیه نمی‌شود ⚠️</string>
+
+    <string name="temp_very_cold">بسیار سرد، لباس گرم بپوشید</string>
+    <string name="temp_cold">سرد، لباس لایه لایه بپوشید</string>
+    <string name="temp_perfect">دمای عالی برای دوچرخه‌سواری</string>
+    <string name="temp_warm">گرم، آب کافی بنوشید</string>
+    <string name="temp_hot">بسیار گرم، از ساعات اوج گرما دوری کنید</string>
+
+    <string name="wind_light">نسیم ملایم، عالی</string>
+    <string name="wind_moderate">باد متوسط</string>
+    <string name="wind_strong">باد شدید، چالش‌برانگیز</string>
+    <string name="wind_very">بسیار بادی، دشوار</string>
+    <string name="wind_extreme">باد شدید، خطرناک</string>
+
+    <string name="precip_none">باران انتظار نمی‌رود</string>
+    <string name="precip_low">احتمال کم باران</string>
+    <string name="precip_some">احتمال کمی باران</string>
+    <string name="precip_moderate">احتمال متوسط باران</string>
+    <string name="precip_high">احتمال زیاد باران</string>
+    <string name="precip_very_likely">احتمال بسیار زیاد باران</string>
+
+    <string name="humidity_very_dry">هوای بسیار خشک</string>
+    <string name="humidity_comfortable">رطوبت راحت</string>
+    <string name="humidity_moderate">رطوبت متوسط</string>
+    <string name="humidity_high">رطوبت زیاد</string>
+    <string name="humidity_very_humid">بسیار مرطوب</string>
+
+    <string name="weather_clear">آب و هوای صاف</string>
+
+
+    <string name="loading">بارگذاری اطلاعات آب و هوا…</string>
+    <string name="error_loading">اوه! خطایی رخ داد!</string>
+    <string name="retry">تلاش مجدد</string>
+    <string name="header_title">🚴‍♂️ پیشبینی Cycle Cast</string>
+    <string name="header_subtitle">%s, %s</string>
+    <string name="best_day_label">🏆 بهترین روز:  </string>
+    <string name="temp_day_night">%d° / %d°</string>
+    <string name="welcome_screen_title">بهترین روز را برای دوچرخه سواری پیدا کنید</string>
+    <string name="welcome_screen_subtitle">ما شرایط آب و هوایی را تجزیه و تحلیل می کنیم و بهترین روزها را برای دوچرخه سواری شما توصیه می کنیم!</string>
+
+</resources>

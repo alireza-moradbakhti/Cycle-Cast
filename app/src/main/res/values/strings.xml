@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">Cycle Cast</string>
+
+    <string name="welcome_message">Welcome to Cycle Cast!</string>
+    <string name="date_format">yyyy-MM-dd</string>
+
+    <!-- UI Elements -->
+    <string name="factor_temperature">Temperature</string>
+    <string name="factor_wind">Wind</string>
+    <string name="factor_precipitation">Precipitation</string>
+    <string name="factor_weather">Weather</string>
+    <string name="factor_humidity">Humidity</string>
+
+    <!-- Error Messages -->
+    <string name="error_network">Network Error. Please check your internet connection.</string>
+    <string name="error_fetch_location">Failed to fetch Location: %s</string>
+    <string name="error_fetch_data">Failed to fetch weather data: %s</string>
+    <string name="error_generic">An unexpected error occurred. %s</string>
+    <string name="error_location">Unable to retrieve location. Please ensure location services are enabled.</string>
+    <string name="error_permission">Location permission denied. Please grant location access.</string>
+    <string name="error_api_limit">API rate limit exceeded. Please try again later.</string>
+    <string name="error_no_data">No weather data available for the specified location.</string>
+    <string name="error_unknown">An unknown error occurred. Please try again.</string>
+
+    <!-- Overall rating -->
+    <string name="cycling_rating_excellent">Perfect for cycling! 🚴‍♂️</string>
+    <string name="cycling_rating_good">Great conditions for a ride! 🚴‍♀️</string>
+    <string name="cycling_rating_moderate">Moderate conditions, be prepared ⚠️</string>
+    <string name="cycling_rating_poor">Challenging conditions 🚫</string>
+    <string name="cycling_rating_dangerous">Not recommended for cycling ⚠️</string>
+
+    <!-- Temperature descriptions -->
+    <string name="temp_very_cold">Very cold, wear warm gear</string>
+    <string name="temp_cold">Cold, layer up</string>
+    <string name="temp_perfect">Perfect temperature for cycling</string>
+    <string name="temp_warm">Warm, stay hydrated</string>
+    <string name="temp_hot">Very hot, avoid peak hours</string>
+
+    <!-- Wind descriptions -->
+    <string name="wind_light">Light breeze, perfect</string>
+    <string name="wind_moderate">Moderate wind</string>
+    <string name="wind_strong">Strong wind, challenging</string>
+    <string name="wind_very">Very windy, difficult</string>
+    <string name="wind_extreme">Extreme wind, dangerous</string>
+
+    <!-- Precipitation descriptions -->
+    <string name="precip_none">No rain expected</string>
+    <string name="precip_low">Low chance of rain</string>
+    <string name="precip_some">Some rain possible</string>
+    <string name="precip_moderate">Moderate rain chance</string>
+    <string name="precip_high">High chance of rain</string>
+    <string name="precip_very_likely">Very likely to rain</string>
+
+    <!-- Humidity descriptions -->
+    <string name="humidity_very_dry">Very dry air</string>
+    <string name="humidity_comfortable">Comfortable humidity</string>
+    <string name="humidity_moderate">Moderate humidity</string>
+    <string name="humidity_high">High humidity</string>
+    <string name="humidity_very_humid">Very humid</string>
+
+    <!-- Default weather description -->
+    <string name="weather_clear">Clear conditions</string>
+
+    <!-- CycleCast Strings -->
+    <string name="loading">Loading Weather Data…</string>
+    <string name="error_loading">Oops! Something went wrong!</string>
+    <string name="retry">Try Again</string>
+    <string name="header_title">🚴‍♂️ Cycle Cast Forecast</string>
+    <string name="header_subtitle">%s, %s</string>
+    <string name="best_day_label">🏆 Best Day: </string>
+    <string name="temp_day_night">%d °/ %d °</string>
+    <string name="welcome_screen_title">Find The Perfect Day for Cycling</string>
+    <string name="welcome_screen_subtitle">We\'ll Analyze Weather Conditions and Recommend the Best days for Your Bike Rides!</string>
+
+
+
+</resources>
